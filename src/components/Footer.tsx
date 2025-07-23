@@ -9,10 +9,12 @@ const Footer = () => {
           <div className="space-y-6">
             <div>
               <div className="flex items-center mb-4">
-                <div className="text-heritage font-playfair font-bold text-3xl">NK</div>
-                <div className="ml-2 text-sm">
-                  <div className="font-semibold">TOURS & TRAVELS</div>
-                  <div className="text-xs text-primary-foreground/80">Your Journey Partners</div>
+                <div className="w-12 h-12 bg-gradient-to-r from-amber-400 to-yellow-500 rounded-lg flex items-center justify-center">
+                  <div className="text-primary font-bold text-lg">🚗</div>
+                </div>
+                <div className="ml-3 text-sm">
+                  <div className="font-semibold">SUMANTH CAR RENTALS</div>
+                  <div className="text-xs text-primary-foreground/80">From Keys to Comfort - We've Got You</div>
                 </div>
               </div>
               <p className="text-primary-foreground/80 leading-relaxed">
@@ -107,7 +109,7 @@ const Footer = () => {
         <div className="border-t border-primary-foreground/20 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <div className="text-primary-foreground/80 text-sm">
-              © 2024 NK Tours & Travels. All rights reserved.
+              © 2024 Sumanth Car Rentals. All rights reserved.
             </div>
             <div className="flex space-x-6 text-sm">
               <a href="#" className="text-primary-foreground/80 hover:text-heritage transition-colors">Privacy Policy</a>

@@ -34,12 +34,12 @@ const Header = () => {
           <div className="flex justify-between items-center h-20">
             {/* Logo */}
             <div className="flex items-center">
-              <div className="text-primary font-playfair font-bold text-3xl">
-                NK
+              <div className="w-12 h-12 bg-gradient-to-r from-amber-400 to-yellow-500 rounded-lg flex items-center justify-center">
+                <div className="text-primary font-bold text-lg">🚗</div>
               </div>
-              <div className="ml-2 text-sm">
-                <div className="font-semibold text-foreground">TOURS & TRAVELS</div>
-                <div className="text-xs text-muted-foreground">Your Journey Partners</div>
+              <div className="ml-3 text-sm">
+                <div className="font-semibold text-foreground">SUMANTH CAR RENTALS</div>
+                <div className="text-xs text-muted-foreground">From Keys to Comfort - We've Got You</div>
               </div>
             </div>
 
