@@ -1,3 +1,4 @@
+import { goTo } from "@/whatsapp";
 import { ArrowRight, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-travel.jpg";
@@ -29,18 +30,18 @@ const Hero = () => {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 animate-fade-in-up [animation-delay:400ms] opacity-0 [animation-fill-mode:forwards]">
-            <Button size="lg" className="gradient-accent hover:opacity-90 transition-all transform hover:scale-105 text-lg px-8 py-6">
+            <Button size="lg" onClick={() => goTo("destinations")} className="gradient-accent hover:opacity-90 transition-all transform hover:scale-105 text-lg px-8 py-6">
               Start Your Adventure
               <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
             
             <Button 
               size="lg" 
-              variant="outline" 
+              variant="outline" onClick={() => goTo("about")} 
               className="border-white/30 text-white hover:bg-white/10 backdrop-blur-sm text-lg px-8 py-6"
             >
               <Play className="mr-2 w-5 h-5" />
-              Watch Our Story
+              Our Story
             </Button>
           </div>
 

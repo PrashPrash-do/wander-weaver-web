@@ -1,3 +1,4 @@
+import { bookOnWhatsApp } from "@/whatsapp";
 import { MapPin, Star, Users } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -126,7 +127,7 @@ const Destinations = () => {
                 </div>
 
                 {/* CTA Button */}
-                <Button className="w-full mt-4 gradient-accent hover:opacity-90 transition-opacity">
+                <Button onClick={() => bookOnWhatsApp(`a trip to ${destination.name}`)} className="w-full mt-4 gradient-accent hover:opacity-90 transition-opacity">
                   Explore Destination
                 </Button>
               </CardContent>
@@ -136,8 +137,8 @@ const Destinations = () => {
 
         {/* View All Button */}
         <div className="text-center mt-12">
-          <Button variant="outline" size="lg" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground">
-            View All Destinations
+          <Button variant="outline" size="lg" onClick={() => bookOnWhatsApp("your other destinations")} className="border-primary text-primary hover:bg-primary hover:text-primary-foreground">
+            Ask About Other Destinations
           </Button>
         </div>
       </div>

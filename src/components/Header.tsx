@@ -1,3 +1,4 @@
+import { bookOnWhatsApp } from "@/whatsapp";
 import { useState } from "react";
 import { Menu, X, Phone, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -60,7 +61,7 @@ const Header = () => {
               <a href="#contact" className="text-foreground hover:text-primary transition-colors font-medium">
                 Contact
               </a>
-              <Button className="gradient-accent hover:opacity-90 transition-opacity">
+              <Button onClick={() => bookOnWhatsApp()} className="gradient-accent hover:opacity-90 transition-opacity">
                 Book Now
               </Button>
             </div>
@@ -94,7 +95,7 @@ const Header = () => {
               <a href="#contact" className="block text-foreground hover:text-primary transition-colors font-medium">
                 Contact
               </a>
-              <Button className="w-full gradient-accent hover:opacity-90 transition-opacity">
+              <Button onClick={() => bookOnWhatsApp()} className="w-full gradient-accent hover:opacity-90 transition-opacity">
                 Book Now
               </Button>
             </div>

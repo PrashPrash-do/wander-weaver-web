@@ -25,18 +25,6 @@ const Footer = () => {
             
             {/* Social Links */}
             <div className="flex space-x-4">
-              <a href="#" className="w-10 h-10 bg-primary-foreground/10 rounded-full flex items-center justify-center hover:bg-heritage transition-colors">
-                <Facebook className="w-5 h-5" />
-              </a>
-              <a href="#" className="w-10 h-10 bg-primary-foreground/10 rounded-full flex items-center justify-center hover:bg-heritage transition-colors">
-                <Instagram className="w-5 h-5" />
-              </a>
-              <a href="#" className="w-10 h-10 bg-primary-foreground/10 rounded-full flex items-center justify-center hover:bg-heritage transition-colors">
-                <Twitter className="w-5 h-5" />
-              </a>
-              <a href="#" className="w-10 h-10 bg-primary-foreground/10 rounded-full flex items-center justify-center hover:bg-heritage transition-colors">
-                <Youtube className="w-5 h-5" />
-              </a>
             </div>
           </div>
 
@@ -49,7 +37,6 @@ const Footer = () => {
               <li><a href="#services" className="text-primary-foreground/80 hover:text-heritage transition-colors">Services</a></li>
               <li><a href="#about" className="text-primary-foreground/80 hover:text-heritage transition-colors">About Us</a></li>
               <li><a href="#contact" className="text-primary-foreground/80 hover:text-heritage transition-colors">Contact</a></li>
-              <li><a href="#" className="text-primary-foreground/80 hover:text-heritage transition-colors">Blog</a></li>
             </ul>
           </div>
 
@@ -57,12 +44,12 @@ const Footer = () => {
           <div>
             <h3 className="font-playfair font-semibold text-lg mb-6">Our Services</h3>
             <ul className="space-y-3">
-              <li><a href="#" className="text-primary-foreground/80 hover:text-heritage transition-colors">Beach Tours</a></li>
-              <li><a href="#" className="text-primary-foreground/80 hover:text-heritage transition-colors">Mountain Adventures</a></li>
-              <li><a href="#" className="text-primary-foreground/80 hover:text-heritage transition-colors">Heritage Sites</a></li>
-              <li><a href="#" className="text-primary-foreground/80 hover:text-heritage transition-colors">Transportation</a></li>
-              <li><a href="#" className="text-primary-foreground/80 hover:text-heritage transition-colors">Hotel Booking</a></li>
-              <li><a href="#" className="text-primary-foreground/80 hover:text-heritage transition-colors">Custom Packages</a></li>
+              <li><a href="#services" className="text-primary-foreground/80 hover:text-heritage transition-colors">Beach Tours</a></li>
+              <li><a href="#services" className="text-primary-foreground/80 hover:text-heritage transition-colors">Mountain Adventures</a></li>
+              <li><a href="#services" className="text-primary-foreground/80 hover:text-heritage transition-colors">Heritage Sites</a></li>
+              <li><a href="#services" className="text-primary-foreground/80 hover:text-heritage transition-colors">Transportation</a></li>
+              <li><a href="#services" className="text-primary-foreground/80 hover:text-heritage transition-colors">Hotel Booking</a></li>
+              <li><a href="#services" className="text-primary-foreground/80 hover:text-heritage transition-colors">Custom Packages</a></li>
             </ul>
           </div>
 
@@ -112,9 +99,6 @@ const Footer = () => {
               © 2024 Sumanth Car Rentals. All rights reserved.
             </div>
             <div className="flex space-x-6 text-sm">
-              <a href="#" className="text-primary-foreground/80 hover:text-heritage transition-colors">Privacy Policy</a>
-              <a href="#" className="text-primary-foreground/80 hover:text-heritage transition-colors">Terms of Service</a>
-              <a href="#" className="text-primary-foreground/80 hover:text-heritage transition-colors">Cancellation Policy</a>
             </div>
           </div>
         </div>
