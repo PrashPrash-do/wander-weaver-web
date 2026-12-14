@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { Fragment, useEffect, useRef, useState, type FormEvent } from 'react';
 import hero from './assets/hero-travel.webp';
 import beach from './assets/beach-destination.webp';
 import hills from './assets/mountain-adventure.webp';
@@ -56,7 +56,7 @@ export default function App() {
         <section className="hero">
           <img ref={bg} src={hero} alt="" />
           <div>
-            <h1>{['From', 'keys', 'to', 'comfort.'].map((w, i) => <span key={w} style={{ animationDelay: `${i * .12}s` }}>{w} </span>)}</h1>
+            <h1>{['From', 'keys', 'to', 'comfort.'].map((w, i) => <Fragment key={w}><span style={{ animationDelay: `${i * .12}s` }}>{w}</span> </Fragment>)}</h1>
             <p>Car rentals and tour packages across South India, with a driver who knows the road.</p>
             <a className="btn" href="#book">Plan your trip</a>
             <a className="btn ghost" href={`tel:${PHONE.replace(/ /g, '')}`}>Call {PHONE}</a>
