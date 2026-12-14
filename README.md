@@ -1,10 +1,11 @@
 # Sumanth Car Rentals
 
-Car rentals and tour packages. Book over WhatsApp.
+Car rental and tour site with a trip form that prepares a WhatsApp message.
 
-Built with React, TypeScript, Vite and Tailwind CSS.
+Built with React, TypeScript and Vite. Plain CSS, self-hosted fonts.
 
-    npm install
-    npm run dev
-
-Deploy: import this repo in Netlify; `netlify.toml` holds the settings.
+```sh
+npm install
+npm run dev
+npm run build
+```
