@@ -48,7 +48,7 @@ export default function App() {
   return (
     <>
       <header>
-        <a href="#top" className="logo">Sumanth Car Rentals</a>
+        <a href="#top" className="logo">Car Rentals</a>
         <nav><a href="#trips">Trips</a><a href="#services">Services</a><a href="#book" className="plate">Get a quote</a></nav>
         <div className="road" aria-hidden="true"><span ref={car}><i /><i /></span></div>
       </header>
@@ -99,7 +99,7 @@ export default function App() {
           </form>
         </section>
       </main>
-      <footer>Sumanth Car Rentals. Feeling happy to drive for you.</footer>
+      <footer>Car Rentals. Feeling happy to drive for you.</footer>
       <a className="chat" href={wa("Hi! I'm interested in your car rental services.")} target="_blank" rel="noopener">WhatsApp us</a>
     </>
   );

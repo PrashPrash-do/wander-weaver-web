@@ -1,4 +1,4 @@
-# Sumanth Car Rentals
+# Car Rentals
 
 Car rental and tour site with a trip form that prepares a WhatsApp message.
 
