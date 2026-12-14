@@ -26,16 +26,24 @@ export default function App() {
   const [to, setTo] = useState('');
   const car = useRef<HTMLSpanElement>(null);
   const bg = useRef<HTMLImageElement>(null);
+  const lane = useRef<HTMLElement>(null);
+  const track = useRef<HTMLDivElement>(null);
   useReveal();
   useEffect(() => {
     const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const onScroll = () => {
       const max = document.documentElement.scrollHeight - innerHeight;
       car.current!.style.left = `calc(${max > 0 ? Math.min(1, scrollY / max) : 0} * (100% - 46px))`;
+      const box = lane.current!, row = track.current!;
+      const wide = !calm && innerWidth > 900 && innerHeight > 620;
+      box.classList.toggle('pinned', wide);
+      const extra = wide ? Math.max(0, row.scrollWidth - row.parentElement!.clientWidth) : 0;
+      box.style.height = wide ? `${innerHeight + extra}px` : '';
+      row.style.transform = wide ? `translateX(${-Math.min(extra, Math.max(0, -box.getBoundingClientRect().top))}px)` : '';
       if (!calm && scrollY < innerHeight) bg.current!.style.transform = `translateY(${scrollY * .25}px) scale(1.08)`;
     };
-    onScroll(); addEventListener('scroll', onScroll, { passive: true });
-    return () => removeEventListener('scroll', onScroll);
+    onScroll(); addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll);
+    return () => { removeEventListener('scroll', onScroll); removeEventListener('resize', onScroll); };
   }, []);
 
   const pick = (place: string) => { setTo(place); document.getElementById('book')!.scrollIntoView({ behavior: 'smooth' }); };
@@ -63,9 +71,10 @@ export default function App() {
           </div>
         </section>
 
-        <section id="trips">
+        <section id="trips" ref={lane}>
+          <div className="pin">
           <h2 data-reveal>Popular trips</h2>
-          <div className="trips">{trips.map((t, i) => (
+          <div className="window"><div className="trips" ref={track}>{trips.map((t, i) => (
             <article key={t.name} data-reveal style={{ transitionDelay: `${i * 110}ms` }}>
               <div className="photo"><img src={t.img} alt={t.place} loading="lazy" /></div>
               <div className="stone">
@@ -75,7 +84,10 @@ export default function App() {
                 <p className="price">From ₹{t.price} <small>for {t.days} days</small></p>
                 <button onClick={() => pick(t.place)}>Plan this trip</button>
               </div>
-            </article>))}</div>
+            </article>))}
+            <a className="more" href="#book">Somewhere else? <b>Tell us the route</b></a>
+          </div></div>
+          </div>
         </section>
 
         <section id="services" className="green">
@@ -99,7 +111,10 @@ export default function App() {
           </form>
         </section>
       </main>
-      <footer>Car Rentals. Feeling happy to drive for you.</footer>
+      <footer>
+        <div className="giant" aria-hidden="true"><span>Feeling happy to drive for you • Feeling happy to drive for you • </span></div>
+        Car Rentals
+      </footer>
       <a className="chat" href={wa("Hi! I'm interested in your car rental services.")} target="_blank" rel="noopener">WhatsApp us</a>
     </>
   );
